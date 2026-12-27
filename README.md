@@ -1,6 +1,6 @@
 <img src="docs/images/project-icon.png" alt="Project icon: a clock with a satellite signal" width="96">
 
-# GPS NTP Server
+# GPS Time Server
 
 A GPS-disciplined stratum 1 NTP server on a Raspberry Pi 3B+, with a LAN-only web dashboard and an admin site.
 
